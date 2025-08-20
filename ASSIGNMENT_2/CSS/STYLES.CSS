@@ -1,0 +1,79 @@
+/* ID Selector */
+#main-header, #main-footer {
+  background-color: #222;
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center; /* centers everything horizontally */
+  gap: 15px; /* spacing between logo and title */
+  text-align: left;
+}
+
+/* Body Background */
+body {
+  background-image: url('../images/C2.jpg'); /* Adjust the path as needed */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* Logo Styling */
+.logo {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+/* Title Styling */
+.title {
+  font-size: 2.5em;
+  margin: 0;
+}
+
+/* Main Movie List Container */
+.movie-list {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+/* Individual Movie Container */
+main .movie {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  background-color: #f9f9f9;
+  transition: background-color 0.3s;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Hover Effect */
+.movie:hover {
+  background-color: #e0f7fa;
+}
+
+/* Consistent Poster Image Size */
+.movie-poster {
+  width: 100%;
+  max-width: 200px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+/* Movie Title Styling */
+.movie-title {
+  color: #007acc;
+  font-size: 1.5em;
+  margin-top: 10px;
+}
+
+/* Description Styling */
+.description {
+  font-size: 1em;
+  color: #333;
+  margin-top: 5px;
+}

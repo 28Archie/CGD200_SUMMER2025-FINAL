@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Michelangelo - Artist Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: url('./IMAGE/ART3.jpeg') no-repeat center center fixed;
+      background-size: cover;
+      color: #333;
+      text-align: center;
+    }
+
+    header {
+      background: rgba(34, 34, 34, 0.8);
+      color: white;
+      padding: 20px;
+    }
+
+    header h1 {
+      margin: 10px 0;
+      font-size: 2.5rem;
+    }
+
+    header img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid #fff;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .gallery div {
+      background: rgba(255, 255, 255, 0.9);
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .btn-link {
+      display: inline-block;
+      margin: 40px auto;
+      padding: 12px 25px;
+      background: #222;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      transition: background 0.3s ease;
+    }
+
+    .btn-link:hover {
+      background: #444;
+    }
+
+    footer {
+      padding: 20px;
+      background: rgba(238, 238, 238, 0.9);
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="./IMAGE/Michelangelo-Buonarroti.jpg" alt="Michelangelo Portrait">
+    <h1>Michelangelo</h1>
+    <p>Renaissance Artist • Sculptor • Painter • Architect</p>
+  </header>
+
+  <section class="gallery">
+    <div>
+      <img src="./IMAGE/David (1504).jpg" alt="David by Michelangelo">
+      <p><strong>David</strong> (1504)</p>
+    </div>
+    <div>
+      <img src="./IMAGE/The Creation of Adam (1512).jpg" alt="Creation of Adam">
+      <p><strong>The Creation of Adam</strong> (1512)</p>
+    </div>
+    <div>
+      <img src="./IMAGE/Moses (1515).jpg" alt="Moses sculpture">
+      <p><strong>Moses</strong> (1515)</p>
+    </div>
+    <div>
+      <img src="./IMAGE/The Last Judgment (1541).jpg" alt="The Last Judgement">
+      <p><strong>The Last Judgment</strong> (1541)</p>
+    </div>
+  </section>
+
+  <a href="https://en.wikipedia.org/wiki/Michelangelo" class="btn-link" target="_blank">
+    Learn More About Michelangelo
+  </a>
+
+  <footer>
+    <p>&copy; 2025 Artist Portfolio. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
